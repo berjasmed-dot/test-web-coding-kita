@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0f0d1f">
+<meta name="description" content="Katalog 24 template undangan digital modern, elegan, dan penuh animasi.">
+<title>Ruang Undangan — Katalog Undangan Digital</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0f0d1f;--ink:#f4f1ff;--muted:#a6a2c2;--p:#8d7ce9;--pk:#f1b8c7;--gold:#f0d58c;--line:#ffffff1c;--glass:#ffffff0d;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}.wrap{width:min(1180px,calc(100% - 40px));margin:auto;position:relative;z-index:2}
+#fx{position:fixed;inset:0;z-index:1;pointer-events:none}
+.aurora{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.aurora i{position:absolute;width:520px;height:520px;border-radius:50%;filter:blur(90px);opacity:.38;animation:drift 18s ease-in-out infinite alternate}
+.aurora i:nth-child(1){background:#6a4bd6;left:-140px;top:-120px}.aurora i:nth-child(2){background:#e58aa8;right:-160px;top:22%;animation-delay:-6s}.aurora i:nth-child(3){background:#2e8f8a;left:25%;bottom:-220px;animation-delay:-11s}
+@keyframes drift{to{transform:translate(90px,60px) scale(1.25)}}
+.glow{position:fixed;width:340px;height:340px;border-radius:50%;background:radial-gradient(#8d7ce933,transparent 65%);pointer-events:none;z-index:1;transform:translate(-50%,-50%);left:-999px;top:-999px}
+#loader{position:fixed;inset:0;background:var(--bg);z-index:100;display:grid;place-items:center;transition:opacity .7s,visibility .7s}
+#loader.off{opacity:0;visibility:hidden}#loader span{font:italic 700 34px 'Playfair Display';background:linear-gradient(90deg,var(--p),var(--gold),var(--pk));-webkit-background-clip:text;background-clip:text;color:transparent;animation:pulse 1.2s infinite}
+@keyframes pulse{50%{opacity:.35;transform:scale(1.08)}}
+header{position:sticky;top:0;z-index:50;background:#0f0d1fb3;backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.nav{height:74px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.5px}
+.brandmark{width:40px;height:40px;border-radius:14px;background:linear-gradient(135deg,var(--p),var(--pk));display:grid;place-items:center;color:#fff;animation:spin 8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.navlinks{display:flex;align-items:center;gap:28px;color:var(--muted);font-size:14px;font-weight:600}.navlinks a:hover{color:#fff}
+.btn,.nav-cta{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;border-radius:999px;padding:14px 24px;background:linear-gradient(120deg,var(--p),#c07bd9,var(--pk));background-size:200% 100%;color:#fff;font:700 14px 'DM Sans';cursor:pointer;transition:.3s;position:relative;overflow:hidden}
+.btn:hover,.nav-cta:hover{background-position:100% 0;transform:translateY(-3px);box-shadow:0 12px 30px #8d7ce955}
+.btn.sec{background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(8px)}
+.hero{padding:80px 0 50px}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:40px}
+.eyebrow{display:inline-flex;gap:8px;background:var(--glass);border:1px solid var(--line);color:var(--gold);padding:8px 15px;border-radius:30px;font-size:12px;font-weight:800;letter-spacing:.8px;text-transform:uppercase}
+h1{font:700 clamp(42px,6vw,72px)/1.07 'Playfair Display',serif;letter-spacing:-1.5px;margin:22px 0 18px}
+h1 .g{font-style:italic;background:linear-gradient(90deg,var(--p),var(--pk),var(--gold),var(--p));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:300% 0}}
+.cur{display:inline-block;width:3px;height:.9em;background:var(--gold);margin-left:4px;vertical-align:-.08em;animation:blink .8s infinite}@keyframes blink{50%{opacity:0}}
+.hero p.lead{font-size:16px;line-height:1.8;color:var(--muted);max-width:520px;margin:0 0 28px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.stats{display:flex;gap:34px;margin-top:38px}.stats b{display:block;font:700 34px 'Playfair Display';color:var(--gold)}.stats span{font-size:12px;color:var(--muted)}
+.stage{height:440px;position:relative;display:grid;place-items:center;perspective:900px}
+.pc{position:absolute;width:210px;height:300px;border-radius:120px 120px 18px 18px;border:6px solid #ffffffd9;box-shadow:0 30px 70px #00000066;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;animation:float 6s ease-in-out infinite}
+.pc small{letter-spacing:3px;font-size:9px}.pc strong{font:600 28px 'Playfair Display';margin:16px 0 8px}.pc em{font:italic 13px 'Playfair Display'}
+.pc.a{background:linear-gradient(150deg,#f7e9e7,#d5b8bd);color:#62464d;--r:-12deg;--x:-95px;--y:15px}
+.pc.b{background:linear-gradient(150deg,#f5efd9,#b7c3a5);color:#49513d;--r:10deg;--x:95px;--y:-10px;animation-delay:-2s}
+.pc.c{background:linear-gradient(150deg,#2a2150,#6a4bd6);color:#f0d58c;--r:0deg;--x:0;--y:-30px;z-index:3;animation-delay:-4s}
+@keyframes float{0%,100%{transform:translate(var(--x),var(--y)) rotate(var(--r))}50%{transform:translate(var(--x),calc(var(--y) - 22px)) rotate(calc(var(--r) + 3deg))}}
+.sp{position:absolute;color:var(--gold);font-size:26px;animation:tw 2.5s ease-in-out infinite}.sp:nth-of-type(1){top:30px;right:50px}.sp:nth-of-type(2){bottom:40px;left:30px;animation-delay:-1s;color:var(--pk)}
+@keyframes tw{50%{transform:scale(1.7) rotate(90deg);opacity:.4}}
+.marq{overflow:hidden;border-block:1px solid var(--line);padding:16px 0;margin:30px 0;background:var(--glass);position:relative;z-index:2}
+.marq div{display:flex;gap:48px;width:max-content;animation:mq 28s linear infinite;font:italic 600 22px 'Playfair Display';color:var(--muted)}.marq b{color:var(--gold);font-style:normal}
+@keyframes mq{to{transform:translateX(-50%)}}
+.section{padding:60px 0}.sh{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:26px}
+.kicker{font-size:11px;letter-spacing:2.5px;color:var(--gold);font-weight:800;text-transform:uppercase}
+h2{font:700 clamp(30px,4vw,46px) 'Playfair Display';margin:9px 0 0;letter-spacing:-.5px}.sh p{color:var(--muted);font-size:14px;margin:0;max-width:360px;line-height:1.7}
+.toolbar{display:flex;justify-content:space-between;gap:14px;align-items:center;margin:22px 0;flex-wrap:wrap}
+.filters{display:flex;gap:8px;flex-wrap:wrap}.filter{border:1px solid var(--line);background:var(--glass);color:var(--muted);border-radius:30px;padding:9px 16px;font:600 12px 'DM Sans';cursor:pointer;transition:.25s}
+.filter.active,.filter:hover{background:linear-gradient(120deg,var(--p),var(--pk));border-color:transparent;color:#fff;transform:translateY(-2px)}
+.search{border:1px solid var(--line);background:var(--glass);color:#fff;border-radius:30px;padding:12px 18px;min-width:230px;outline:none;font:13px 'DM Sans';transition:.25s}.search:focus{border-color:var(--p);box-shadow:0 0 0 4px #8d7ce933}
+.count{font-size:12px;color:var(--muted);margin-bottom:16px}.count b{color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.template{background:var(--glass);border:1px solid var(--line);border-radius:22px;overflow:hidden;transition:transform .2s,box-shadow .3s,border-color .3s;transform:perspective(800px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));animation:pop .6s both}
+@keyframes pop{from{opacity:0;transform:translateY(40px) scale(.92)}}
+.template:hover{border-color:#8d7ce988;box-shadow:0 24px 50px #00000066,0 0 30px #8d7ce933}
+.thumb{height:260px;position:relative;display:grid;place-items:center;overflow:hidden}
+.thumb:before{content:"";position:absolute;width:150px;height:205px;border:7px solid #ffffffb8;border-radius:100px 100px 8px 8px;box-shadow:0 15px 35px #00000030;transition:.5s}
+.template:hover .thumb:before{transform:scale(1.08) translateY(-4px)}
+.thumb:after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,#ffffff66,transparent);transform:skewX(-20deg);transition:.8s}
+.template:hover .thumb:after{left:130%}
+.motif{z-index:1;text-align:center;color:var(--t);font:600 21px 'Playfair Display';line-height:1.2;padding:0 10px;animation:bob 4s ease-in-out infinite}
+.motif small{display:block;font:700 7px 'DM Sans';letter-spacing:2px;margin-bottom:10px}.motif em{display:block;font:italic 11px 'Playfair Display';margin-top:8px}
+@keyframes bob{50%{transform:translateY(-6px)}}
+.badge{position:absolute;top:12px;left:12px;z-index:3;background:#0f0d1fcc;color:var(--gold);font-size:10px;font-weight:800;padding:5px 10px;border-radius:20px;letter-spacing:.5px;animation:tw 3s infinite}
+.tb{padding:15px;display:flex;justify-content:space-between;align-items:center;gap:10px}.tb b{font-size:13px;display:block}.tb p{margin:3px 0 0;color:var(--muted);font-size:11px;text-transform:capitalize}
+.open{white-space:nowrap;color:var(--gold);font-size:12px;font-weight:800;transition:.25s}.template:hover .open{transform:translateX(4px)}
+.empty{display:none;text-align:center;padding:40px;color:var(--muted);grid-column:1/-1}
+.feats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.feat{background:var(--glass);border:1px solid var(--line);border-radius:22px;padding:26px;transition:.3s}.feat:hover{transform:translateY(-8px);border-color:var(--p)}
+.feat i{font-style:normal;font-size:30px;display:inline-block;animation:bob 3s ease-in-out infinite}.feat b{display:block;margin:14px 0 6px}.feat p{margin:0;color:var(--muted);font-size:13px;line-height:1.65}
+.how{background:linear-gradient(135deg,#8d7ce922,#f1b8c71a);border:1px solid var(--line);border-radius:30px;padding:40px;display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}
+.steps{display:grid;gap:18px}.step{display:flex;gap:14px;align-items:flex-start}
+.num{width:34px;height:34px;flex:none;border-radius:12px;background:linear-gradient(135deg,var(--p),var(--pk));display:grid;place-items:center;font-weight:800}.step b{font-size:14px}.step p{font-size:12px;color:var(--muted);line-height:1.6;margin:4px 0 0}
+.how>div:first-child p{color:var(--muted);line-height:1.8;font-size:14px}
+.contact{border-radius:30px;padding:46px;display:flex;justify-content:space-between;align-items:center;gap:25px;position:relative;background:#171433;border:1px solid transparent;background-clip:padding-box}
+.contact:before{content:"";position:absolute;inset:-1px;z-index:-1;border-radius:31px;background:conic-gradient(from var(--a,0deg),var(--p),var(--pk),var(--gold),var(--p));animation:rot 5s linear infinite}
+@property --a{syntax:'<angle>';initial-value:0deg;inherits:false}@keyframes rot{to{--a:360deg}}
+.contact h2{margin:0}.contact p{color:var(--muted);line-height:1.7;font-size:14px;max-width:500px}
+footer{padding:30px 0;color:#7e7a99;font-size:12px;position:relative;z-index:2}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.wa{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#20bd68;color:#fff;display:grid;place-items:center;font-size:25px;z-index:60;animation:ring 2s infinite}
+@keyframes ring{0%{box-shadow:0 0 0 0 #20bd6877}100%{box-shadow:0 0 0 22px #20bd6800}}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+@media(max-width:980px){.grid{grid-template-columns:repeat(3,1fr)}.feats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:800px){.hero-grid{grid-template-columns:1fr}.stage{height:380px}.grid{grid-template-columns:repeat(2,1fr)}.sh{display:block}.sh p{margin-top:10px}.navlinks a:not(.nav-cta){display:none}.how{grid-template-columns:1fr;padding:26px}.contact{display:block;padding:28px}.contact .btn{margin-top:12px}}
+@media(max-width:520px){.wrap{width:calc(100% - 28px)}.nav{height:64px}.nav-cta{padding:10px 14px;font-size:12px}.brand{font-size:14px}.pc{width:160px;height:235px}.pc strong{font-size:22px}.grid{gap:11px}.thumb{height:200px}.thumb:before{width:115px;height:158px}.motif{font-size:16px}.tb{display:block;padding:12px}.open{display:block;margin-top:8px;font-size:11px}.search{width:100%}.filters{flex-wrap:nowrap;overflow:auto;padding-bottom:5px;width:100%}.filter{white-space:nowrap}.stats{gap:20px}.feats{grid-template-columns:1fr}.section{padding:40px 0}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="loader"><span>Ruang Ucapan Digital dan undangan Digital✦</span></div>
+<div class="aurora"><i></i><i></i><i></i></div><canvas id="fx"></canvas><div class="glow" id="glow"></div>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><span class="brandmark">✦</span><span>UCAPAN & UNDANGAN DIGITAL KITA</span></a>
+<nav class="navlinks"><a href="#template">Katalog</a><a href="#fitur">Keunggulan</a><a href="#cara">Cara Pesan</a><a class="nav-cta" href="#" data-wa>Pesan via WhatsApp ↗</a></nav>
+</div></header>
+<main id="home">
+<section class="hero"><div class="wrap hero-grid">
+<div>
+<span class="eyebrow">✧ Undangan digital, lebih berkesan</span>
+<h1>Rayakan momen<br>istimewa dengan<br>cara yang <span class="g" id="tw">indah.</span><span class="cur"></span></h1>
+<p class="lead">Pilih dari 24 desain undangan digital dengan animasi memukau. Praktis dibagikan, tampil elegan, dan siap menemani hari spesialmu.</p>
+<div class="actions"><a class="btn" href="#template">Jelajahi Katalog ↓</a><a class="btn sec" href="#" data-wa>Hubungi Kami ↗</a></div>
+<div class="stats"><div><b data-n="24">0</b><span>Template</span></div><div><b data-n="8">0</b><span>Kategori gaya</span></div><div><b data-n="100" data-s="%">0</b><span>Responsif HP</span></div></div>
+</div>
+<div class="stage" aria-label="Contoh desain undangan">
+<span class="sp">✧</span><span class="sp">✦</span>
+<div class="pc a"><small>THE WEDDING OF</small><strong>Raka<br>&amp; Aulia</strong><em>Save the date</em></div>
+<div class="pc b"><small>YOU ARE INVITED</small><strong>Our<br>Special Day</strong><em>With love</em></div>
+<div class="pc c"><small>JOIN OUR DAY</small><strong>Forever<br>Yours</strong><em>Happily ever after</em></div>
+</div>
+</div></section>
+
+<div class="marq"><div id="mq"></div></div>
+
+<section class="section" id="template"><div class="wrap">
+<div class="sh rv"><div><span class="kicker">Koleksi desain</span><h2>Temukan template favorit</h2></div><p>Pilih tampilan yang paling sesuai dengan momen spesialmu, lalu klik untuk melihat template.</p></div>
+<div class="toolbar rv"><div class="filters" id="filters"></div><input class="search" id="search" type="search" placeholder="Cari gaya template..." aria-label="Cari template"></div>
+<div class="count" id="count"></div>
+<div class="grid" id="grid"><div class="empty" id="empty">Template tidak ditemukan. Coba kata kunci lain.</div></div>
+</div></section>
+
+<section class="section" id="fitur"><div class="wrap">
+<div class="sh rv"><div><span class="kicker">Kenapa kami</span><h2>Dibuat untuk memukau</h2></div><p>Setiap template dirancang agar tamu terkesan sejak detik pertama.</p></div>
+<div class="feats">
+<div class="feat rv"><i>✨</i><b>Animasi mewah</b><p>Transisi halus dan efek visual yang membuat undangan terasa hidup.</p></div>
+<div class="feat rv"><i>📱</i><b>Responsif di semua HP</b><p>Tampil rapi di layar kecil maupun besar, tanpa perlu install aplikasi.</p></div>
+<div class="feat rv"><i>🔗</i><b>Sekali bagikan</b><p>Kirim lewat satu tautan ke WhatsApp, Instagram, atau media sosial lain.</p></div>
+<div class="feat rv"><i>🎨</i><b>Banyak pilihan gaya</b><p>Dari elegan, floral, islami, adat, hingga modern dan dark luxe.</p></div>
+</div></div></section>
+
+<section class="section" id="cara"><div class="wrap how rv">
+<div><span class="kicker">Mudah dan praktis</span><h2>Mulai dari desain,<br>lanjut ke momen bahagia.</h2><p>Tidak perlu proses yang rumit. Pilih template dan hubungi kami untuk melanjutkan pemesanan.</p></div>
+<div class="steps">
+<div class="step"><span class="num">1</span><div><b>Pilih template</b><p>Jelajahi katalog dan tentukan desain yang kamu suka.</p></div></div>
+<div class="step"><span class="num">2</span><div><b>Lihat desain</b><p>Klik “Lihat template” untuk membuka tautan desain pilihan.</p></div></div>
+<div class="step"><span class="num">3</span><div><b>Pesan melalui WhatsApp</b><p>Kirim pesan kepada kami untuk konsultasi dan proses selanjutnya.</p></div></div>
+</div></div></section>
+
+<section class="section"><div class="wrap contact rv">
+<div><span class="kicker">Ada yang ingin ditanyakan?</span><h2>Yuk, wujudkan undangan impianmu.</h2><p>Hubungi kami langsung melalui WhatsApp. Kami siap membantu memilih desain yang tepat untuk hari spesialmu.</p></div>
+<a class="btn" href="#" data-wa>Pesan Sekarang ↗</a>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Ruang Undangan. All rights reserved.</span><span>Dibuat untuk momen yang berarti ✦</span></div></footer>
+<a class="wa" href="#" data-wa aria-label="Chat WhatsApp">☏</a>
+
+<script>
+// ====== PENGATURAN ======
+const WHATSAPP_NUMBER = "628XXXXXXXXXX"; // ganti: kode negara tanpa +, contoh 6281234567890
+const WHATSAPP_MESSAGE = "Halo, saya ingin bertanya dan memesan undangan digital.";
+// Format: [nama, kategori, warna1, warna2, warnaTeks, "kecil|judul (/ = baris baru)|tagline", badge, LINK_TEMPLATE]
+// Ganti "#" di akhir tiap baris dengan link template Anda. Tambah baris baru untuk menambah template.
+const T = [
+["Elegan Klasik","elegan","#ead9c7","#b68f78","#654d40","THE WEDDING OF|Forever/begins|with love","Populer","#"],
+["Classic Gold","elegan","#e8dfc7","#b8a477","#655638","WE INVITE YOU|A Day/To Remember|With joy","","#"],
+["Royal Ivory","elegan","#f3ede2","#cdb89a","#5a4630","ROYAL WEDDING|Ever/After|Our fairytale","Baru","#"],
+["Pearl Luxe","elegan","#efeaf1","#b9a9c9","#4d3f63","PEARL & LACE|Timeless/Love|Since forever","","#"],
+["Minimalis Clean","minimalis","#f2eee5","#c9c1b3","#5f5b52","YOU ARE INVITED|Our/Special Day|Save the date","","#"],
+["Pure White","minimalis","#f7f6f3","#d9d6cf","#3d3b37","SIMPLY LOVE|Just/Us Two|Join us","Populer","#"],
+["Sage Simple","minimalis","#e3e8dc","#aab99c","#3f4c36","A SIMPLE DAY|Green/Together|With grace","","#"],
+["Mist Lines","minimalis","#e9e9ea","#a9aaad","#2f3033","MONOCHROME|One/Promise|Forever","Baru","#"],
+["Floral Garden","floral","#f2dce0","#c4b7a1","#74515b","TOGETHER WITH LOVE|Blooming/Love|Wedding invitation","Populer","#"],
+["Soft Blossom","floral","#f4e5dc","#d5aeb0","#805b5b","OUR BEGINNING|Love/in Bloom|You're invited","","#"],
+["Peony Dream","floral","#f8dfe4","#e0a3b4","#7a3d52","PEONY WEDDING|Sweet/Peonies|Be our guest","Baru","#"],
+["Wild Meadow","floral","#e6ecd2","#b9c78c","#4a5a2a","MEADOW LOVE|Wild/& Free|Come celebrate","","#"],
+["Modern Geometric","modern","#cbd7d1","#849b91","#344b42","JOIN OUR DAY|Two Souls/One Story|Happily ever after","","#"],
+["Sunset Pop","modern","#ffd3b0","#f08a7a","#6b2f33","GOLDEN HOUR|Love/Glow|Party starts","Baru","#"],
+["Ocean Breeze","modern","#cfe6ee","#6fa7bd","#1f4a5c","BEACH WEDDING|Sea/of Love|Salt & vows","","#"],
+["Neon Vibe","modern","#1f1b3a","#6b4bd6","#e9defc","THE NEW ERA|Next/Chapter|Let's go","Hot","#"],
+["Rustic Kayu","rustic","#e2cdb0","#a67c52","#4e3520","COUNTRY LOVE|Woodland/Vows|Under the oak","","#"],
+["Boho Dried","rustic","#f0dcc6","#c99a7b","#6a4430","BOHO WEDDING|Free/Spirit|Barefoot love","Populer","#"],
+["Forest Pine","rustic","#cdd8c3","#6f8a64","#28391f","INTO THE WOODS|Evergreen/Love|Always","","#"],
+["Barakah","islami","#dfe9e4","#5f9a85","#1f4d40","بِسْمِ ٱللَّٰهِ|Walimatul/Ursy|Barakallahu lakuma","Populer","#"],
+["Bismillah Gold","islami","#f0e6c8","#c3a24f","#4d3d12","WALIMATUL URSY|Sakinah/Mawaddah|Warahmah","","#"],
+["Adat Nusantara","adat","#e9cfa4","#a8472f","#4a1e12","PERNIKAHAN ADAT|Cinta/Nusantara|Budaya & kasih","Baru","#"],
+["Batik Klasik","adat","#e8d5b0","#6b4a2b","#3a2412","TRADISI KITA|Batik/Cinta|Warisan leluhur","","#"],
+["Midnight Gold","dark","#1b1a2e","#3b3560","#f0d58c","MIDNIGHT GALA|Golden/Night|A luxe evening","Hot","#"],
+["Black Velvet","dark","#121214","#3a2f4a","#e8c9a0","BLACK TIE|Velvet/Vows|Dress to impress","","#"]
+];
+const CAT = {all:"Semua",elegan:"Elegan",minimalis:"Minimalis",floral:"Floral",modern:"Modern",rustic:"Rustic",islami:"Islami",adat:"Adat",dark:"Dark Luxe"};
+
+// ====== WHATSAPP & TAHUN ======
+document.querySelectorAll("[data-wa]").forEach(a=>{a.href=`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WHATSAPP_MESSAGE)}`;a.target="_blank";a.rel="noopener"});
+document.getElementById("year").textContent=new Date().getFullYear();
+
+// ====== RENDER KATALOG ======
+const $=s=>document.querySelector(s),grid=$("#grid"),fbox=$("#filters");
+fbox.innerHTML=Object.entries(CAT).map(([k,v],i)=>`<button class="filter${i?"":" active"}" data-f="${k}">${v}</button>`).join("");
+T.forEach((t,i)=>{
+  const [n,c,c1,c2,tone,m,b,u]=t,[s,h,e]=m.split("|");
+  const el=document.createElement("article");
+  el.className="template";el.dataset.cat=c;el.dataset.name=(n+" "+c).toLowerCase();el.style.animationDelay=(i%8)*60+"ms";
+  el.innerHTML=`<a href="${u}" target="_blank" rel="noopener"><div class="thumb" style="background:linear-gradient(135deg,${c1},${c2});--t:${tone}">${b?`<span class="badge">${b==="Hot"?"🔥":"✦"} ${b}</span>`:""}<div class="motif"><small>${s}</small>${h.replace("/","<br>")}<em>${e}</em></div></div><div class="tb"><div><b>${n}</b><p>${c}</p></div><span class="open">Lihat ↗</span></div></a>`;
+  grid.insertBefore(el,$("#empty"));
+});
+const cards=[...document.querySelectorAll(".template")],search=$("#search");let af="all";
+function update(){
+  const q=search.value.toLowerCase().trim();let k=0;
+  cards.forEach(c=>{const ok=(af==="all"||c.dataset.cat===af)&&c.dataset.name.includes(q);c.style.display=ok?"":"none";if(ok){k++;c.style.animation="none";c.offsetHeight;c.style.animation="";}});
+  $("#empty").style.display=k?"none":"block";
+  $("#count").innerHTML=`Menampilkan <b>${k}</b> dari ${cards.length} template`;
+}
+fbox.addEventListener("click",e=>{const b=e.target.closest(".filter");if(!b)return;fbox.querySelectorAll(".filter").forEach(x=>x.classList.remove("active"));b.classList.add("active");af=b.dataset.f;update()});
+search.addEventListener("input",update);update();
+
+// ====== MARQUEE ======
+const words=Object.values(CAT).slice(1).map(v=>`<span>${v}</span><b>✦</b>`).join("");
+$("#mq").innerHTML=words+words+words+words;
+
+// ====== TILT 3D KARTU ======
+cards.forEach(c=>{
+  c.addEventListener("mousemove",e=>{const r=c.getBoundingClientRect();c.style.setProperty("--ry",((e.clientX-r.left)/r.width-.5)*14+"deg");c.style.setProperty("--rx",-((e.clientY-r.top)/r.height-.5)*14+"deg")});
+  c.addEventListener("mouseleave",()=>{c.style.setProperty("--rx","0deg");c.style.setProperty("--ry","0deg")});
+});
+
+// ====== TYPEWRITER ======
+const tw=$("#tw"),W=["indah.","berkesan.","elegan.","tak terlupakan."];let wi=0,ci=W[0].length,del=true;
+(function type(){
+  const w=W[wi];tw.textContent=w.slice(0,ci);
+  if(del){ci--;if(ci<0){del=false;wi=(wi+1)%W.length;ci=0}}else{ci++;if(ci>w.length){del=true;ci=w.length;return setTimeout(type,1600)}}
+  setTimeout(type,del?55:95);
+})();
+
+// ====== REVEAL & COUNTER ======
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll(".rv").forEach((el,i)=>{el.style.transitionDelay=(i%4)*90+"ms";io.observe(el)});
+document.querySelectorAll("[data-n]").forEach(el=>{
+  const to=+el.dataset.n,s=el.dataset.s||"";let t0;
+  const step=t=>{t0=t0||t;const p=Math.min((t-t0)/1500,1);el.textContent=Math.round(to*(1-Math.pow(1-p,3)))+s;if(p<1)requestAnimationFrame(step)};
+  setTimeout(()=>requestAnimationFrame(step),700);
+});
+
+// ====== KELOPAK & KILAU JATUH (CANVAS) ======
+const cv=$("#fx"),cx=cv.getContext("2d");let P=[];
+function size(){cv.width=innerWidth;cv.height=innerHeight}size();addEventListener("resize",size);
+const cols=["#f1b8c7","#f0d58c","#b9a9ff","#ffffff"];
+for(let i=0;i<(innerWidth<600?22:48);i++)P.push({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*5+2,v:Math.random()*.7+.3,w:Math.random()*Math.PI*2,s:Math.random()*.03+.01,c:cols[i%4],a:Math.random()*Math.PI});
+(function draw(){
+  cx.clearRect(0,0,cv.width,cv.height);
+  P.forEach(p=>{
+    p.y+=p.v;p.w+=p.s;p.a+=.02;p.x+=Math.sin(p.w)*.7;
+    if(p.y>cv.height+10){p.y=-10;p.x=Math.random()*cv.width}
+    cx.save();cx.translate(p.x,p.y);cx.rotate(p.a);cx.globalAlpha=.55;cx.fillStyle=p.c;
+    cx.beginPath();cx.ellipse(0,0,p.r,p.r*.55,0,0,7);cx.fill();cx.restore();
+  });
+  requestAnimationFrame(draw);
+})();
+
+// ====== GLOW KURSOR & LOADER ======
+const g=$("#glow");addEventListener("pointermove",e=>{g.style.left=e.clientX+"px";g.style.top=e.clientY+"px"});
+addEventListener("load",()=>setTimeout(()=>$("#loader").classList.add("off"),600));
+</script>
+</body>
+</html>
